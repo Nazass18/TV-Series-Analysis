@@ -10,7 +10,7 @@ Industri serial TV mengalami transformasi besar-besaran dalam dua dekade terakhi
 
 Namun pertanyaan mendasar tetap relevan:  
 - Apa yang membuat sebuah serial TV **sukses** dan **dicintai penonton**?
-- Faktor apa saja — dari durasi, genre, pemeran, hingga tema cerita — yang **paling berpengaruh** terhadap rating tinggi?
+- Faktor apa saja, dari durasi, genre, pemeran, hingga tema cerita yang **paling berpengaruh** terhadap rating tinggi?
 
 Proyek ini menganalisis dataset `TV Series.csv` berisi **50.000 entri serial TV** dengan atribut:  
 `Series Title`, `Release Year`, `Runtime`, `Genre`, `Rating`, `Cast`, dan `Synopsis` untuk menjawab pertanyaan-pertanyaan tersebut secara berbasis data (*data-driven*).
