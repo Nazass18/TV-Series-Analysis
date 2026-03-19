@@ -1,6 +1,6 @@
 # 📺 Portofolio Analisis Data: TV Series Global
 
-> **Proyek Data Analysis** — Mengeksplorasi dataset **50.000 serial TV** untuk mengungkap pola rating, genre, durasi episode, daya tarik bintang, dan tema cerita yang membentuk industri hiburan televisi.
+> **Proyek Data Analysis** Mengeksplorasi dataset **50.000 serial TV** untuk mengungkap pola rating, genre, durasi episode, daya tarik bintang, dan tema cerita yang membentuk industri hiburan televisi.
 
 ---
 
